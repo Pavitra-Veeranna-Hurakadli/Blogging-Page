@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Simple Blogging Page</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<h1>Simple Blogging Page</h1>
+
+		<form id="blog-form">
+			<input id="title" type="text" placeholder="Blog title" required>
+			<textarea id="content" placeholder="Write your blog content..." required></textarea>
+			<div class="controls">
+				<button type="submit">Add Blog</button>
+				<button type="button" id="export-json">Export JSON</button>
+				<button type="button" id="clear-blogs">Clear All</button>
+			</div>
+		</form>
+
+		<section id="blogs"></section>
+
+		<div id="json-modal" class="modal hidden">
+			<div class="modal-content">
+				<h3>Blogs JSON</h3>
+				<textarea id="json-output" readonly></textarea>
+				<button id="close-json">Close</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
